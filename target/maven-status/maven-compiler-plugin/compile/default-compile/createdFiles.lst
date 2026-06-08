@@ -1,0 +1,6 @@
+com\mycompany\transportevehiculo\Vehiculo.class
+Transporte\DaoVehiculo.class
+com\mycompany\transportevehiculo\Avion.class
+com\mycompany\transportevehiculo\Moto.class
+ec\edu\espoch\empresatransporte\EmpresaTransporte.class
+com\mycompany\transportevehiculo\Carro.class
